@@ -6,89 +6,120 @@
   --font-arabic: 'Amiri', 'Traditional Arabic', 'Scheherazade New', serif;
   --font-urdu: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', 'Urdu Typesetting', serif;
 
-  --color-background: #000000;
-  --color-card: #171717;
-  --color-card-foreground: #fafafa;
-  --color-text-main: #fafafa;
-  --color-text-muted: #a3a3a3;
-  --color-primary: #ffffff;
-  --color-primary-foreground: #000000;
-  --color-primary-hover: #e5e5e5;
-  --color-secondary: #262626;
-  --color-secondary-hover: #404040;
-  --color-border-main: #262626;
-  --color-surface: #171717;
-  --color-slate-950: #000000;
-  --color-slate-900: #171717;
-  --color-slate-800: #262626;
-  --color-slate-700: #404040;
+  --color-background: #f7f8f3;
+  --color-card: #ffffff;
+  --color-card-foreground: #18372d;
+  --color-text-main: #18372d;
+  --color-text-muted: #64766c;
+  --color-primary: #166534;
+  --color-primary-foreground: #ffffff;
+  --color-primary-hover: #14532d;
+  --color-secondary: #e8eee7;
+  --color-secondary-hover: #dce7dc;
+  --color-border-main: #e2e9df;
+  --color-surface: #ffffff;
+  --color-slate-50: #f8faf7;
+  --color-slate-100: #f2f6f1;
+  --color-slate-200: #e8eee7;
+  --color-slate-300: #e2eae1;
+  --color-slate-400: #dce6dc;
+  --color-slate-500: #d5e1d6;
+  --color-slate-600: #d0ded1;
+  --color-slate-700: #e5ede5;
+  --color-slate-800: #f0f4ef;
+  --color-slate-900: #ffffff;
+  --color-slate-950: #f7f8f3;
 
-  --color-emerald-50: #fafafa;
-  --color-emerald-100: #f5f5f5;
-  --color-emerald-200: #e5e5e5;
-  --color-emerald-300: #d4d4d4;
-  --color-emerald-400: #fafafa;
-  --color-emerald-500: #ffffff;
-  --color-emerald-600: #e5e5e5;
-  --color-emerald-700: #a3a3a3;
-  --color-emerald-800: #262626;
-  --color-emerald-900: #171717;
-  --color-emerald-950: #000000;
+  --color-neutral-50: #f8faf7;
+  --color-neutral-100: #f2f6f1;
+  --color-neutral-200: #e8eee7;
+  --color-neutral-300: #dce6dc;
+  --color-neutral-400: #6b7e73;
+  --color-neutral-500: #5b7064;
+  --color-neutral-600: #d4e0d5;
+  --color-neutral-700: #e5ede5;
+  --color-neutral-800: #f0f4ef;
+  --color-neutral-850: #fafcf9;
+  --color-neutral-900: #ffffff;
+  --color-neutral-950: #f7f8f3;
 
-  --color-teal-50: #fafafa;
-  --color-teal-100: #f5f5f5;
-  --color-teal-200: #e5e5e5;
-  --color-teal-300: #d4d4d4;
-  --color-teal-400: #fafafa;
-  --color-teal-500: #ffffff;
-  --color-teal-600: #e5e5e5;
-  --color-teal-700: #a3a3a3;
-  --color-teal-800: #262626;
-  --color-teal-900: #171717;
-  --color-teal-950: #000000;
+  --color-zinc-100: #f2f6f1;
+  --color-zinc-200: #e8eee7;
+  --color-zinc-300: #dce6dc;
+  --color-zinc-400: #6b7e73;
+  --color-zinc-500: #5b7064;
+  --color-zinc-600: #d4e0d5;
+  --color-zinc-700: #e5ede5;
+  --color-zinc-800: #f0f4ef;
+  --color-zinc-900: #ffffff;
+  --color-zinc-950: #f7f8f3;
 
-  --color-green-50: #fafafa;
-  --color-green-100: #f5f5f5;
-  --color-green-200: #e5e5e5;
-  --color-green-300: #d4d4d4;
-  --color-green-400: #fafafa;
-  --color-green-500: #ffffff;
-  --color-green-600: #e5e5e5;
-  --color-green-700: #a3a3a3;
-  --color-green-800: #262626;
-  --color-green-900: #171717;
-  --color-green-950: #000000;
+  --color-emerald-50: #ecfdf5;
+  --color-emerald-100: #d1fae5;
+  --color-emerald-200: #a7f3d0;
+  --color-emerald-300: #6ee7b7;
+  --color-emerald-400: #34d399;
+  --color-emerald-500: #10b981;
+  --color-emerald-600: #059669;
+  --color-emerald-700: #047857;
+  --color-emerald-800: #065f46;
+  --color-emerald-900: #064e3b;
+  --color-emerald-950: #022c22;
+
+  --color-teal-50: #f0fdfa;
+  --color-teal-100: #ccfbf1;
+  --color-teal-200: #99f6e4;
+  --color-teal-300: #5eead4;
+  --color-teal-400: #2dd4bf;
+  --color-teal-500: #14b8a6;
+  --color-teal-600: #0d9488;
+  --color-teal-700: #0f766e;
+  --color-teal-800: #115e59;
+  --color-teal-900: #134e4a;
+  --color-teal-950: #042f2e;
+
+  --color-green-50: #f0fdf4;
+  --color-green-100: #dcfce7;
+  --color-green-200: #bbf7d0;
+  --color-green-300: #86efac;
+  --color-green-400: #4ade80;
+  --color-green-500: #22c55e;
+  --color-green-600: #16a34a;
+  --color-green-700: #15803d;
+  --color-green-800: #166534;
+  --color-green-900: #14532d;
+  --color-green-950: #052e16;
 }
 
 :root {
-  --background: #000000;
-  --card: #171717;
-  --surface: #171717;
-  --card-foreground: #fafafa;
-  --text: #fafafa;
-  --text-main: #fafafa;
-  --text-muted: #a3a3a3;
-  --text-subtle: #737373;
-  --primary: #ffffff;
-  --primary-foreground: #000000;
-  --primary-hover: #e5e5e5;
-  --primary-light: rgba(255, 255, 255, 0.08);
-  --primary-border: rgba(255, 255, 255, 0.2);
-  --secondary: #262626;
-  --secondary-hover: #404040;
-  --border: #262626;
-  color-scheme: dark;
+  --background: #f7f8f3;
+  --card: #ffffff;
+  --surface: #ffffff;
+  --card-foreground: #18372d;
+  --text: #18372d;
+  --text-main: #18372d;
+  --text-muted: #64766c;
+  --text-subtle: #829187;
+  --primary: #166534;
+  --primary-foreground: #ffffff;
+  --primary-hover: #14532d;
+  --primary-light: rgba(22, 101, 52, 0.08);
+  --primary-border: rgba(22, 101, 52, 0.18);
+  --secondary: #e8eee7;
+  --secondary-hover: #dce7dc;
+  --border: #e2e9df;
+  color-scheme: light;
 }
 
 html {
-  background-color: #000000;
-  color: #fafafa;
-  color-scheme: dark;
+  background-color: #f7f8f3;
+  color: #18372d;
+  color-scheme: light;
 }
 
 body {
-  background-color: #000000;
-  color: #fafafa;
+  background-color: #f7f8f3;
+  color: #18372d;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   min-height: 100vh;
   margin: 0;
@@ -109,7 +140,132 @@ body {
   font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', 'Urdu Typesetting', serif !important;
 }
 
-/* Ultra-Minimalist Monochromatic Global Utility Styles */
+/* Keep older dark utility classes compatible while pages move to the light theme. */
+.bg-black {
+  background-color: var(--background);
+}
+
+[class~="bg-black/95"] {
+  background-color: rgba(255, 255, 255, 0.96);
+}
+
+.bg-neutral-900.text-white,
+[class~="bg-neutral-900/80"].text-white {
+  background-color: #166534;
+  color: #ffffff;
+}
+
+.text-white {
+  color: #18372d;
+}
+
+.text-black,
+.text-neutral-50,
+.text-neutral-100,
+.text-neutral-200,
+.text-neutral-300,
+.text-neutral-700,
+.text-neutral-800,
+.text-neutral-900,
+.text-slate-50,
+.text-slate-100,
+.text-slate-200,
+.text-slate-300,
+.text-slate-700,
+.text-slate-800,
+.text-slate-900,
+.text-slate-950,
+.text-zinc-100,
+.text-zinc-200,
+.text-zinc-300 {
+  color: #18372d;
+}
+
+.text-neutral-400,
+.text-neutral-500,
+.text-neutral-600,
+.text-slate-400,
+.text-slate-500,
+.text-slate-600,
+.text-zinc-400,
+.text-zinc-500,
+.text-gray-500,
+.text-gray-700 {
+  color: #64766c;
+}
+
+:is(
+  [class*="bg-emerald-"],
+  [class*="bg-green-"],
+  [class*="bg-teal-"],
+  [class*="bg-blue-"],
+  [class*="bg-indigo-"],
+  [class*="bg-purple-"],
+  [class*="bg-rose-"],
+  [class*="bg-red-"],
+  [class*="bg-amber-700"],
+  [class*="bg-amber-800"],
+  [class*="bg-orange-700"],
+  [class*="bg-orange-800"],
+  [class*="bg-cyan-700"],
+  [class*="bg-cyan-800"]
+).text-white,
+:is(
+  [class*="bg-emerald-"],
+  [class*="bg-green-"],
+  [class*="bg-teal-"],
+  [class*="bg-blue-"],
+  [class*="bg-indigo-"],
+  [class*="bg-purple-"],
+  [class*="bg-rose-"],
+  [class*="bg-red-"],
+  [class*="bg-amber-700"],
+  [class*="bg-amber-800"],
+  [class*="bg-orange-700"],
+  [class*="bg-orange-800"],
+  [class*="bg-cyan-700"],
+  [class*="bg-cyan-800"]
+) .text-white,
+[class~="bg-black/80"].text-white,
+[class~="bg-black/80"] .text-white {
+  color: #ffffff;
+}
+
+[class~="border-white"],
+[class~="border-white/5"],
+[class~="border-white/10"] {
+  border-color: #e2e9df;
+}
+
+[class~="ring-white"],
+[class~="ring-white/30"],
+[class~="ring-white/40"] {
+  --tw-ring-color: #43835d;
+}
+
+[class~="focus:border-white"]:focus,
+[class~="focus-within:border-white"]:focus-within {
+  border-color: #43835d;
+}
+
+[class~="focus:ring-white"]:focus,
+[class~="focus-within:ring-white"]:focus-within {
+  --tw-ring-color: #43835d;
+}
+
+[class~="bg-black/10"],
+[class~="bg-black/20"],
+[class~="bg-black/30"],
+[class~="bg-black/40"],
+[class~="bg-black/60"] {
+  background-color: rgba(22, 101, 52, 0.04);
+}
+
+[class~="placeholder-slate-500"]::placeholder {
+  color: #829187;
+}
+
+/* Shared theme utility styles */
 .bg-theme-bg {
   background-color: var(--background);
 }

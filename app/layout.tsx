@@ -79,7 +79,7 @@ export default function RootLayout({
         />
       </head>
       <body 
-        className="min-h-screen flex flex-col bg-black text-neutral-50 font-sans antialiased selection:bg-white selection:text-black"
+        className="min-h-screen flex flex-col bg-background text-text-main font-sans antialiased selection:bg-neutral-900 selection:text-white"
         suppressHydrationWarning
       >
         <header className="w-full flex flex-col z-50">
@@ -87,7 +87,7 @@ export default function RootLayout({
           <Navbar />
         </header>
 
-        <main className="flex-grow flex flex-col relative w-full bg-black text-neutral-50">
+        <main className="flex-grow flex flex-col relative w-full bg-background text-text-main">
           {children}
         </main>
 
